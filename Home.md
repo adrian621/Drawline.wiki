@@ -1,4 +1,3 @@
 Welcome to the Drawline wiki!
 
-Nice>
-Jakobi>
+    Jakobi.getDataURL();
